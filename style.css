@@ -1,0 +1,37 @@
+/* Styling untuk komponen utama */
+#komponen-salam {
+    /* Jarak di luar (Margin) dan di dalam (Padding) */
+    padding: 20px;
+    margin: 50px auto; 
+    
+    /* Gaya visual */
+    border: 1px solid #61dafb; 
+    border-radius: 8px; 
+    width: 300px; 
+    text-align: center; 
+    font-family: Arial, sans-serif;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #282c34;
+    margin-top: 0;
+    transition: color 0.5s; /* Animasi perubahan warna */
+}
+
+button {
+    background-color: #61dafb;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 15px 0; 
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #4fa0c0;
+    transform: translateY(-1px);
+}
