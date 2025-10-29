@@ -25,8 +25,9 @@ tombol.addEventListener('click', function() {
         tombol.style.backgroundColor = '#ff6347';
         
     } else if (hitungan > 10) {
-        teksSalam.textContent = `Anda Sudah Klik ${hitungan} Kali!`;
+        teksSalam.textContent = `Masih ${hitungan} Klik terus!`;
     }
     
     console.log(`Jumlah klik: ${hitungan}`);
+
 });
